@@ -1,0 +1,1029 @@
+:root {
+  --main-fs: 16px;
+  --lg-fs-large: 36px;
+  --lg-fs-light: 30px;
+  --md-fs-light: 24px;
+  --md-fs-lighter: 20px;
+  --sm-fs-large: 18px;
+  --sm-fs-mid: 15px;
+  --sm-fs-light: 14px;
+  --sm-fs-lighter: 12px;
+  --sm-fs-lightest: 11px;
+  --sm-fs-mostLight: 10px;
+  --xs-fs-largest: 9px;
+  --xs-fs-larger: 8px;
+  --xs-fs-large: 7px;
+  --xs-fs-lite: 6px;
+
+  --lh-superTight: 1;
+  --lh-strongTight: 1.1;
+  --lh-tight: 1.2;
+  --lh-lessTight: 1.25;
+  --lh-moreLessTight: 1.3;
+  --lh-lesserTight: 1.35;
+  --lh-mostLesserTight: 1.4;
+  --lh-lessestTight: 1.45;
+  --lh-normal: 1.5;
+  --lh-little-loose: 1.55;
+  --lh-lessertiny-loose: 1.6;
+  --lh-loose: 1.65;
+
+  --purple-10: #f3e8ff;
+  --purple-50: #f5f3ff;
+  --purple-100: #ede9fe;
+  --purple-200: #7e23fd;
+  --purple-300: #7b26fd;
+  --purple-400: #7f22fe;
+  --purple-500: #8e51ff;
+  --purple-600: #8200db;
+
+  --black-300: #101828;
+  --black-400: #364153;
+  --black-500: #3c4c6d3a;
+
+  --of-white-100: #f6f3f4;
+  --of-white-200: #f3f4f6;
+  --of-white-300: #f8fafc;
+  --of-white-400: #f2f7fc;
+  --of-white-500: #fbf9fa;
+  --of-white-600: #f9fafbcc;
+
+  --gray-50: #f3f4f6;
+  --gray-100: #ebe6e7;
+  --gray-200: #364153;
+  --gray-300: #6a7282;
+  --gray-400: #99a1af;
+  --gray-500: #9aa2b0;
+  --gray-600: #d1d5dc;
+  --gray-700: #e5e7eb;
+  --gray-800: #4a5565;
+
+  --sky-blue-100: #eef2ff;
+  --sky-blue-200: #4f39f6;
+  --sky-blue-300: #5538f8;
+  --sky-blue-400: #1760fd;
+  --sky-blue-500: #297cff;
+  --sky-blue-600: #1e6afd;
+  --sky-blue-700: #4698ff;
+
+  --blue-200: #dbeafe;
+  --blue-300: #155dfc;
+  --blue-400: #1447e6;
+
+  --yellow-50: #fef3c6;
+  --yellow-100: #fffbeb;
+  --yelow-200: #fff9eb;
+  --yellow-300: #ffb100;
+  --yellow-400: #ff7203;
+  --yellow-500: #ffb900;
+  --yellow-600: #fef3c6;
+  --yellew-700: #ede9fe;
+  --yellew-800: #ffb900;
+  --yellow-900: #b55200;
+
+  --red-100: #ffe4e6;
+  --red-200: #fff1f2;
+  --red-300: #fd1c51;
+  --red-400: #ea0019;
+  --red-500: oklab(0.999994 0.0000455677 0.0000200868 / 0.7);
+  --red-600: #ff2056;
+  --red-700: #ec003f;
+  --red-800: #eb0040;
+  --red-900: #fb2c36;
+  --red-1000: #ffe4e6;
+
+  --green-100: #dbfce7;
+  --green-200: #ecfdf5;
+  --green-300: #d0fae5;
+  --green-400: #009966;
+  --green-500: #00bc7d;
+  --green-600: #008236;
+
+  --form-input-pace-holder-color: #7c7d7d;
+  --search-input-pace-holder-color: #99a1af;
+
+  --black-shadow-300: 0 1px 3px 0 #0000001a, 0 1px 2px -1px #0000001a;
+  --black-shadow-400: 0 4px 6px -1px #0000001a, 0 2px 4px -2px #0000001a;
+  --black-shadow-500: 0 25px 50px -12px #00000040;
+  --black-shadow-600: 0 10px 15px -3px #0000001a, 0 4px 6px -4px #0000001a;
+  --blue-shadow-200: 0 10px 15px -3px #2b7fff40, 0 4px 6px -4px #2b7fff40;
+  --purple-shadow-100: 0 10px 15px -3px #8e51ff40, 0 4px 6px -4px #8e51ff40;
+  --purple-shadow-200: 0 10px 15px -3px #8e51ff4d, 0 4px 6px -4px #8e51ff4d;
+  --yellow-shadow-100: 0 10px 15px -3px #fe9a0040, 0 4px 6px -4px #fe9a0040;
+  --red-shadow-100: 0 10px 15px -3px #ff205640, 0 4px 6px -4px #ff205640;
+  --input-shadow-200: 0 0 0 2px
+    color-mix(in oklab, oklch(60.6% 0.25 292.717) 20%, transparent);
+  --linear-gradient-addBTN-bg: linear-gradient(
+    to right,
+    var(--purple-400),
+    var(--sky-blue-200)
+  );
+  --linear-gradient-main-bg: linear-gradient(
+    to right,
+    var(--of-white-300),
+    var(--of-white-400)
+  );
+  --linear-gradient-logo-bg: linear-gradient(
+    to right bottom,
+    var(--purple-300),
+    var(--sky-blue-300)
+  );
+  --linear-gradient-mix-blue-100: linear-gradient(
+    to right bottom,
+    var(--sky-blue-500),
+    var(--sky-blue-400)
+  );
+  --linear-gradient-mix-blue-200: linear-gradient(
+    to right bottom,
+    var(--sky-blue-700),
+    var(--sky-blue-600)
+  );
+  --linear-gradient-mix-yellow: linear-gradient(
+    to right bottom,
+    var(--yellow-300),
+    var(--yellow-400)
+  );
+  --linear-gradient-mix-red: linear-gradient(
+    to right bottom,
+    var(--red-300),
+    var(--red-400)
+  );
+
+  --linear-gradient-blue-image-place-holder: linear-gradient(
+    to right bottom,
+    #00b1df,
+    #0468f9
+  );
+  --linear-gradient-red-image-place-holder: linear-gradient(
+    to right bottom,
+    #fd1d5a,
+    #e80074
+  );
+  --linear-gradient-yellow-image-place-holder: linear-gradient(
+    to right bottom,
+    #fd9400,
+    #f65300
+  );
+  --linear-gradient-purple-image-place-holder: linear-gradient(
+    to right bottom,
+    #8f4dff,
+    #971cfb
+  );
+
+  --nav-bordor: 1px solid oklab(0.928 -0.000571842 -0.00597269 / 0.5);
+}
+
+body {
+  font-family: Inter, sans-serif;
+  color: var(--gray-300);
+  font-size: var(--main-fs);
+  line-height: var(--lh-normal);
+  padding-top: 81px;
+  background: var(--linear-gradient-main-bg);
+}
+
+textarea {
+  resize: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  color: var(--black-300);
+}
+
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+a {
+  color: inherit;
+}
+
+.container {
+  max-width: 1280px;
+  padding-inline: 32px;
+}
+
+.mt-20 {
+  margin-top: var(--md-fs-lighter);
+}
+
+.my-btn {
+  font-size: var(--sm-fs-light);
+  line-height: var(--lh-mostLesserTight);
+  border-radius: var(--sm-fs-lighter);
+}
+
+.add-btn {
+  background: var(--linear-gradient-addBTN-bg);
+}
+
+.icon-btn {
+  border-radius: var(--sm-fs-lighter);
+  transition:
+    color 0.3s,
+    background 0.3s;
+}
+
+input.my-input,
+select.my-input,
+textarea.my-input {
+  border-radius: var(--sm-fs-lighter);
+  outline: none;
+  transition:
+    border-color 0.3s,
+    box-shadow 0.3s;
+}
+
+input.my-input:focus,
+select.my-input:focus,
+textarea.my-input:focus {
+  box-shadow: var(--input-shadow-200);
+  border: 1px solid var(--purple-500);
+}
+
+input.my-input.red-border,
+select.my-input.red-border,
+textarea.my-input.red-border {
+  border: 1px solid var(--red-900);
+}
+
+h3.info-text-fs.contact-name,
+.info-text-fs {
+  font-size: var(--sm-fs-light);
+  line-height: var(--lh-mostLesserTight);
+}
+
+nav {
+  border-bottom: var(--nav-bordor);
+  background: var(--red-500);
+  backdrop-filter: blur(20px);
+}
+
+nav .container {
+  padding-block: 16px;
+}
+
+nav .user__image,
+.nav__logo {
+  border-radius: var(--sm-fs-lighter);
+}
+
+.nav__logo {
+  background: var(--linear-gradient-logo-bg);
+  box-shadow: var(--purple-shadow-100);
+  font-size: var(--sm-fs-large);
+  margin-right: var(--sm-fs-lighter);
+  width: 44px;
+  height: 44px;
+}
+
+h1 {
+  font-size: var(--md-fs-light);
+  line-height: var(--lh-lesserTight);
+  letter-spacing: 0.0196rem;
+}
+
+h1 span {
+  color: var(--purple-400);
+}
+
+nav .add-btn i,
+.nav__subtitle {
+  font-size: var(--sm-fs-lighter);
+  line-height: var(--lh-moreLessTight);
+}
+
+.my-navbar-collapse {
+  gap: var(--sm-fs-lighter);
+}
+
+nav .add-btn {
+  padding: 10px 20px;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+nav .add-btn:hover {
+  box-shadow: var(--purple-shadow-200);
+  transform: translateY(-10%);
+}
+
+nav .user__image,
+nav .icon-btn {
+  width: 40px;
+  height: 40px;
+}
+
+nav .icon-btn {
+  display: flex;
+  color: var(--gray-300);
+}
+
+nav .icon-btn:hover {
+  background: var(--of-white-200);
+  color: var(--black-400);
+}
+
+.modal.modal-static .modal-dialog {
+  transform: none;
+}
+
+main {
+  padding-block: 32px;
+}
+
+.statistics {
+  margin-bottom: 32px;
+}
+
+.my-card {
+  padding: 20px;
+  border: 1px solid var(--of-white-100);
+  box-shadow: var(--black-shadow-300);
+  transition: box-shadow 0.3s;
+  letter-spacing: 0.0196rem;
+}
+
+.my-card:hover {
+  box-shadow: var(--black-shadow-400);
+}
+
+.card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--sm-fs-lighter);
+  margin-right: var(--main-fs);
+}
+
+.my-card h3 {
+  color: var(--gray-300);
+  font-size: var(--sm-fs-lighter);
+  line-height: var(--lh-moreLessTight);
+  text-transform: uppercase;
+}
+
+.my-card div span {
+  color: var(--black-300);
+  font-size: var(--md-fs-light);
+  line-height: var(--lh-lesserTight);
+}
+
+.card-icon.blue {
+  background: var(--linear-gradient-mix-blue-100);
+  box-shadow: var(--blue-shadow-200);
+}
+
+.card-icon.yellow {
+  background: var(--linear-gradient-mix-yellow);
+  box-shadow: var(--yellow-shadow-100);
+}
+
+.card-icon.red {
+  background: var(--linear-gradient-mix-red);
+  box-shadow: var(--red-shadow-100);
+}
+
+.all-contacts {
+  grid-template-columns: 71% 4fr;
+  gap: 32px;
+}
+
+.contact-place-holder span,
+.content h2 {
+  font-size: var(--lg-fs-light);
+}
+
+.content h2 {
+  line-height: var(--lh-tight);
+  letter-spacing: 0.6336px;
+}
+
+.short-cut .card-image .image-place-holder,
+.short-cut .card-image img,
+.over-view .place-holder,
+.over-view .card-icon,
+.card-foot button,
+.card-foot a,
+.guid-text,
+.content .search-input,
+.content .info-line {
+  font-size: var(--sm-fs-light);
+  line-height: var(--lh-mostLesserTight);
+}
+
+.content .my-input {
+  padding: 14px 16px 14px 44px;
+  margin-top: var(--md-fs-lighter);
+  color: var(--black-400);
+  border: 1px solid var(--gray-100);
+}
+
+.search-input span {
+  left: 15px;
+  top: 35px;
+  color: var(--gray-500);
+  font-size: var(--sm-fs-mid);
+}
+
+.contact-place-holder {
+  padding-block: 80px;
+}
+
+.emergency-contacts,
+.over-view .favorites-contacts,
+.card-image,
+.contact-card {
+  box-shadow: var(--black-shadow-300);
+}
+
+.emergency-contacts,
+.over-view .favorites-contacts,
+.contact-card {
+  border: 1px solid var(--of-white-100);
+}
+
+.contact-card {
+  transition: box-shadow 0.3s;
+}
+
+.contact-card:hover {
+  box-shadow: var(--black-shadow-600);
+}
+
+.card-content {
+  padding: 16px 16px 12px 16px;
+}
+
+.card-image {
+  width: 56px;
+  height: 56px;
+  margin-right: var(--sm-fs-light);
+}
+
+#emergencyContactsContent,
+#favoritesContactsContent {
+  gap: 12px;
+}
+
+.content input::placeholder {
+  color: var(--search-input-pace-holder-color);
+}
+
+.short-cut,
+.card-image,
+.card-image img,
+.image-place-holder {
+  border-radius: var(--sm-fs-lighter);
+}
+
+.card-image img,
+.image-place-holder {
+  font-size: var(--sm-fs-large);
+  line-height: var(--lh-little-loose);
+}
+
+.card-image .image-icon {
+  width: 24px;
+  height: 24px;
+  font-size: var(--xs-fs-large);
+  right: -4px;
+  border: 2px solid #fff;
+}
+
+.card-image .favorites-icon {
+  top: -4px;
+  background: var(--yellow-500);
+}
+
+.short-cut:hover .contact-red-icon-hover,
+.card-image .emergency-icon {
+  background: var(--red-600);
+}
+
+.card-image .emergency-icon {
+  bottom: -4px;
+}
+
+.blue-image-place-holder {
+  background: var(--linear-gradient-blue-image-place-holder);
+}
+
+.red-image-place-holder {
+  background: var(--linear-gradient-red-image-place-holder);
+}
+
+.yellow-image-place-holder {
+  background: var(--linear-gradient-yellow-image-place-holder);
+}
+
+.purple-image-place-holder {
+  background: var(--linear-gradient-purple-image-place-holder);
+}
+
+.contact-blue-icon {
+  color: var(--blue-300);
+  background: var(--blue-200);
+}
+
+.contact-purple-icon-hover:hover,
+.contact-purple-icon-hover,
+.contact-purple-icon {
+  color: var(--purple-400);
+}
+
+.contact-purple-icon-hover:hover,
+.contact-purple-icon {
+  background: var(--purple-100);
+}
+
+.contact-purple-icon-hover {
+  background: var(--purple-50);
+}
+
+.contact-green-icon-hover:hover,
+.contact-green-icon-hover,
+.contact-green-icon {
+  color: var(--green-400);
+}
+
+.short-cut .contact-green-icon-hover,
+.contact-green-icon-hover:hover,
+.contact-green-icon {
+  background: var(--green-300);
+}
+
+.contact-purple-icon-hover,
+.short-cut,
+.contact-favorite-btn-active,
+.contact-green-icon-hover {
+  transition: background 0.3s;
+}
+
+.contact-green-icon-hover {
+  background: var(--green-200);
+}
+
+.contact-red-btn-hover:hover,
+.emergency-short-cut:hover,
+.over-view .head.red,
+.contact-red-btn,
+.contact-red-icon {
+  background: var(--red-200);
+}
+
+.contact-red-btn {
+  color: var(--red-800);
+}
+
+.contact-red-btn-hover:hover,
+.short-cut .contact-red-icon-hover,
+.contact-red-icon,
+.contact-red-btn i {
+  color: var(--red-700);
+}
+
+.contact-blue-btn-hover:hover {
+  color: var(--sky-blue-200);
+  background: var(--sky-blue-100);
+}
+
+.yellow-mail-btn,
+.card-foot button,
+.card-foot a,
+.contact-favorite-btn,
+.contact-green-icon-hover {
+  transition:
+    background 0.3s,
+    color 0.3s;
+}
+
+.short-cut:hover .contact-green-icon-hover,
+.short-cut:hover .contact-red-icon-hover,
+.contact-red-icon-hover:hover {
+  color: #fff;
+}
+
+.contact-red-icon-hover:hover {
+  background: var(--red-700);
+}
+
+.optional-data-icon {
+  font-size: var(--sm-fs-mostLight);
+}
+
+.optional-data-icon {
+  width: 28px;
+  height: 28px;
+  margin-right: var(--sm-fs-mostLight);
+}
+
+.over-view h3,
+button[aria-label="set and unset emergency"],
+button[aria-label="set and unset favorite"],
+.contact-main-info h3 {
+  font-size: var(--main-fs);
+  line-height: var(--lh-normal);
+}
+
+.tags span,
+.contact-main-info .contact-number-icon {
+  border-radius: var(--xs-fs-lite);
+}
+
+.contact-main-info .contact-number-icon {
+  width: 24px;
+  height: 24px;
+  font-size: var(--xs-fs-largest);
+}
+
+.tags span {
+  font-size: var(--sm-fs-lightest);
+  padding-block: 5px;
+  text-transform: capitalize;
+}
+
+.family-tag {
+  color: var(--blue-400);
+  background: var(--blue-200);
+}
+
+.friends-tag {
+  color: var(--green-600);
+  background: var(--green-100);
+}
+
+.work-tag {
+  color: var(--purple-600);
+  background: var(--purple-10);
+}
+
+.school-tag {
+  color: var(--yellow-900);
+  background: var(--yellow-50);
+}
+
+.other-tag {
+  color: var(--black-400);
+  background: var(--gray-50);
+}
+
+.card-foot {
+  padding: 10px 16px;
+  border-top: 1px solid var(--of-white-100);
+  background: var(--of-white-600);
+}
+
+.over-view .card-icon,
+.card-foot a,
+.card-foot button {
+  width: 36px;
+  height: 36px;
+}
+
+.card-foot .right-btns,
+.card-foot .left-btns {
+  gap: var(--xs-fs-lite);
+}
+
+.short-cut,
+button[aria-label="set and unset emergency"],
+button[aria-label="set and unset favorite"],
+button[aria-label="Delete contact"],
+button[aria-label="Edit contact"] {
+  background: var(--of-white-500);
+}
+
+.over-view .place-holder,
+.guid-text,
+button[aria-label="set and unset emergency"],
+button[aria-label="set and unset favorite"] {
+  color: var(--gray-400);
+}
+
+button[aria-label="Delete contact"],
+button[aria-label="Edit contact"] {
+  color: var(--gray-300);
+}
+
+button.contact-emergency-btn-active,
+button.contact-emergency-btn:hover {
+  color: var(--red-600);
+}
+
+button.contact-emergency-btn-active {
+  background: var(--red-200);
+  transition: background 0.3s;
+}
+
+button.contact-emergency-btn-active:hover {
+  background: var(--red-1000);
+}
+
+.contact-emergency-btn:hover {
+  background: var(--of-white-100);
+}
+
+.contact-favorite-btn-active {
+  background: var(--red-200);
+}
+
+.short-cut .contact-red-icon-hover {
+  background: var(--red-100);
+}
+
+button.contact-favorite-btn-active,
+button.contact-favorite-btn:hover {
+  color: var(--yellow-500);
+}
+
+.contact-favorite-btn:hover {
+  background: var(--of-white-100);
+}
+
+button.contact-favorite-btn-active {
+  background: var(--yellow-100);
+}
+
+button.contact-favorite-btn-active:hover {
+  background: var(--yellow-600);
+}
+
+.short-cut {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.short-cut .card-image .image-place-holder,
+.short-cut .card-image img,
+.short-cut .card-image {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--xs-fs-larger);
+}
+
+.short-cut button,
+.short-cut .contact-number {
+  font-size: var(--sm-fs-lighter);
+}
+
+.short-cut .call-Btn {
+  border-radius: var(--xs-fs-larger);
+}
+
+.short-cut .contact-number {
+  line-height: var(--lh-lesserTight);
+}
+
+.short-cut button {
+  width: 32px;
+  height: 32px;
+}
+
+.short-cut:hover .contact-green-icon-hover {
+  background: var(--green-500);
+}
+
+.favorite-short-cut:hover {
+  background: var(--yellow-100);
+}
+
+.contact-place-holder span {
+  width: 80px;
+  height: 80px;
+  background: var(--of-white-200);
+  color: var(--gray-600);
+}
+
+.over-view {
+  height: fit-content;
+  top: 112px;
+}
+
+.over-view .head {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--of-white-100);
+  border-radius: 16px 16px 0 0;
+}
+
+.over-view .head.yellow {
+  background: var(--yelow-200);
+}
+
+.over-view .card-icon {
+  margin-right: var(--sm-fs-lighter);
+}
+
+.over-view .sub-title {
+  font-size: var(--sm-fs-lightest);
+  line-height: var(--lh-little-loose);
+}
+
+.over-view .contants {
+  padding: var(--sm-fs-lighter);
+  border-radius: 0 0 16px 16px;
+}
+
+.over-view .place-holder {
+  padding-block: 32px;
+}
+
+.over-view .favorites-contacts {
+  margin-bottom: var(--md-fs-lighter);
+}
+
+.modal {
+  backdrop-filter: blur(4px);
+  background-color: var(--black-500);
+}
+
+body.modal-open {
+  overflow-y: auto !important;
+  padding-right: 0 !important;
+}
+
+.modal-content {
+  max-height: 90vh;
+  max-width: 32rem;
+  box-shadow: var(--black-shadow-300);
+}
+
+.modal-dialog {
+  max-width: 512px !important;
+}
+
+.modal-head {
+  border-bottom: 1px solid var(--of-white-100);
+}
+
+.modal-head h2 {
+  font-size: var(--md-fs-lighter);
+  line-height: var(--lh-mostLesserTight);
+}
+
+.my-btn-close {
+  color: var(--gray-400);
+  font-size: var(--sm-fs-lighter);
+  width: 36px;
+  height: 36px;
+}
+
+.modal-body .form-input.checkbox-fuild .form-check-box,
+.modal-body input[type="checkbox"],
+.modal-body .form-input.checkbox-fuild .form-check-box label,
+.my-btn-close:hover {
+  color: var(--gray-800);
+}
+
+.modal-body .img .upload-btn,
+.my-btn-close:hover {
+  background: var(--of-white-100);
+}
+
+.my-modal-body {
+  overflow-y: auto;
+  min-height: 0;
+  scrollbar-width: none;
+  overscroll-behavior: contain;
+}
+
+.my-modal-body::-webkit-scrollbar {
+  display: none;
+}
+
+.modal-body .img {
+  text-align: center;
+  margin-bottom: var(--md-fs-lighter);
+}
+
+.modal-body .img .contact-image,
+.modal-body .img .image-place-holder {
+  width: 96px;
+  height: 96px;
+  font-size: var(--lg-fs-light);
+  margin-bottom: var(--sm-fs-lightest);
+}
+
+.modal-body .img .image-place-holder {
+  background: var(--linear-gradient-mix-blue-200);
+}
+
+.modal-body .form-input.checkbox-fuild label,
+.modal-body .img .upload-btn,
+.modal-body .form-input {
+  font-size: var(--sm-fs-light);
+  line-height: var(--lh-mostLesserTight);
+}
+
+.modal-footer {
+  row-gap: var(--sm-fs-lighter);
+}
+
+.modal-footer .cancel-btn,
+.modal-body .form-input label,
+.modal-body .img .upload-btn {
+  color: var(--black-400);
+}
+
+.modal-footer .cancel-btn,
+.modal-body .img .upload-btn {
+  transition: background 0.3s;
+}
+
+.modal-footer .cancel-btn:hover,
+.modal-body .img .upload-btn:hover {
+  background: var(--gray-700);
+}
+
+.modal-body .img .upload-btn i {
+  color: var(--gray-300);
+}
+
+.modal-body .form-input label {
+  margin-bottom: var(--xs-fs-lite);
+}
+
+.modal-body textarea,
+.modal-body select,
+.modal-body input {
+  padding: 12px 16px;
+  border: 1px solid var(--gray-600);
+  background: var(--of-white-500);
+}
+
+.modal-body input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+}
+
+.modal-body .form-input.checkbox-fuild .form-check-box,
+.modal-body input[type="checkbox"],
+.modal-body .form-input.checkbox-fuild .form-check-box label {
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.modal-body select::placeholder,
+.modal-body textarea::placeholder,
+.modal-body input::placeholder {
+  color: var(--form-input-pace-holder-color);
+}
+
+.modal-body .form-input.checkbox-fuild .form-check-box:hover label {
+  color: var(--black-300);
+}
+
+.modal-body .form-input.checkbox-fuild .form-check-box label i.fa-star {
+  color: var(--yellow-500);
+}
+
+.modal-body .form-input.checkbox-fuild .form-check-box label i.fa-heart-pulse {
+  color: var(--red-600);
+}
+
+.modal-footer div:first-of-type {
+  padding-right: var(--xs-fs-lite);
+}
+
+.modal-footer div:last-of-type {
+  padding-left: var(--xs-fs-lite);
+}
+
+.modal-footer .my-btn {
+  padding: 12px 20px;
+}
+
+.modal-footer .cancel-btn {
+  background: var(--of-white-200);
+}
+
+.modal-footer .add-btn {
+  transition: box-shadow 0.3s;
+}
+
+.modal-footer .add-btn:hover {
+  box-shadow: var(--purple-shadow-100);
+}
+
+.modal-body input:focus,
+.modal-body .form-input textarea:focus,
+.modal-body .form-input select:focus {
+  background: #fff;
+}
+
+.warning-msg {
+  color: var(--red-600);
+  font-size: var(--sm-fs-lighter);
+  line-height: var(--lh-moreLessTight);
+  margin-top: var(--xs-fs-lite);
+}
+
+.yellow-mail-btn:hover {
+  color: var(--yellew-800);
+  background: var(--yellew-700);
+}
